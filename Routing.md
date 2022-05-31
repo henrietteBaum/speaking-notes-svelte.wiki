@@ -1,5 +1,12 @@
+For routing I have used Svelte-SPA-Router, import on the top of the page:
+
+```jsx
+  import { push } from "svelte-spa-router";
+```
+
+
 Routing inside App.svelte:
-```svelte
+```jsx
 <nav>
   <a href="/#/">Editor</a>
   <a href="/#/help">Help</a>
@@ -12,7 +19,7 @@ For routing to Help and About I put a button inside my sveltestrap-Nav, which li
 
 [Stackoverflow:](https://stackoverflow.com/questions/65649357/svelte-pass-useaction-to-component-child)
 
-```svelte
+```jsx
 <script>
   import { Button } from 'sveltestrap';
   import { push } from 'svelte-spa-router';
@@ -26,7 +33,7 @@ For routing to Help and About I put a button inside my sveltestrap-Nav, which li
 
 And in my EditorMenu:
 
-```svelte
+```jsx
 <script>
   import { push } from "svelte-spa-router"
 
