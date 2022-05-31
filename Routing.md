@@ -1,10 +1,10 @@
 Routing inside App.svelte:
-```js
-	<nav>
-		<a href="/#/">Editor</a>
-		<a href="/#/help">Help</a>
-		<a href="/#/about">About</a>
-	</nav> 
+```svelte
+<nav>
+  <a href="/#/">Editor</a>
+  <a href="/#/help">Help</a>
+  <a href="/#/about">About</a>
+</nav> 
 ```
 Instead of setting up a navigation in App.svelte I habe used **Sveltestrap** in a separate component `EditorMenu`, because I want to use the Dropdown from Sveltestrap.
 
@@ -26,7 +26,7 @@ For routing to Help and About I put a button inside my sveltestrap-Nav, which li
 
 And in my EditorMenu:
 
-```html
+```svelte
 <script>
   import { push } from "svelte-spa-router"
 
