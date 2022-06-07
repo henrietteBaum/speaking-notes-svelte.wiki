@@ -3,7 +3,7 @@
 Source: https://blog.stranianelli.com/svelte-et-github-english/
 
 By default when you set up a github page it will show the content from the README. 
-To sho the app, create a new branch on the app repository named `gh-page`. 
+To show the app, create a new branch on the app repository named `gh-page`. 
 The separate branch also allows us to use a specific npm package **gh-pages**.
 
 ![screenshot: branches on vscode](./images/screen-vscode-branch.png)
