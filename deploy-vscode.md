@@ -1,20 +1,20 @@
 # create and deploy in VSCode
 
 First create your Svelte-App and initalize a repository in VSCode.
-![screenshot: vscode initialize repository](/images/screen-vscode-initialize-repo.png)
+![screenshot: vscode initialize repository](./images/screen-vscode-initialize-repo.png)
 
 Stage and commit all changes, then you can just use the button **Publish Brunch** inside VSCode, if your IDE is allready registert to GitHub.
 
 After this create a new branch named `gh-pages`. You can do this with VSCode-tools or GitLens.
 
-![screenshot: new branch in vscode-explorer](/images/vscode-new-branch.png)
+![screenshot: new branch in vscode-explorer](./images/vscode-new-branch.png)
 
 New branch:
 
 
 And publish brunch, on GitHub -> Settings -> Page you will see the new page.
 
-![screenshot: create new branch inside vscode](/images/vscode-new-branch-created.png)
+![screenshot: create new branch inside vscode](./images/vscode-new-branch-created.png)
 
 
 
@@ -74,7 +74,7 @@ npm run build
 
 The public-folder now contains a new folder `build`:
 
-![screenshot: public- and build- folder in vscode](/images/screen-vscode-build-folder.png)
+![screenshot: public- and build- folder in vscode](./images/screen-vscode-build-folder.png)
 
 Upload the compiled code to GitHub, on command line or inside VSCode
 
